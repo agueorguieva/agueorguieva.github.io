@@ -11,16 +11,16 @@ redirect_from:
 
 I study safety and data privacy in consumer-facing AI systems using empirical methods. I ground this work in law and policy, aiming to better understand and improve the legal mechanisms we use to constrain AI behavior and remedy harm.
 
-<hr class="divider">
+<hr class="divider tight">
 
 <ul class="contact-top">
   <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
   <li><a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a></li>
 </ul>
 
-<hr class="divider">
+<hr class="divider tight">
 
-<p class="previous-heading"><strong>Previous work</strong></p>
+<p class="previous-heading"><strong>Previous work</strong> <a class="cv-link" href="{{ page.cv }}" target="_blank" rel="noopener">CV (PDF)</a></p>
 <ul class="previous">
   <li>Intern at <a href="https://cdt.org/">Center for Democracy and Technology</a></li>
   <li>Fellow at <a href="https://reglab.stanford.edu/">Stanford RegLab</a></li>

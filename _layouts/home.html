@@ -66,11 +66,11 @@
     .divider { border: 0; border-top: 1px solid var(--rule); margin: 18px 0 14px; }
     .previous-heading { margin: 0 0 6px !important; }
     .contact-top { list-style: none; padding: 0; margin: 0; }
-    .contact-top li { margin: 0 0 4px; }
+    .contact-top li { margin: 0; }
+    .divider.tight { margin: 8px 0; }
+    .cv-link { margin-left: 10px; font-size: 13.5px; }
     .previous { list-style: none; padding: 0; margin: 0; }
     .previous li { margin: 0 0 5px; }
-    .contact { list-style: none; padding: 0; margin: 0; font-size: 14px; }
-    .contact li { margin: 0 0 4px; }
 
     /* Right column: sections of expandable items */
     .list + .list { margin-top: 40px; }
@@ -144,10 +144,6 @@
       <h1>{{ site.author.name }}</h1>
       {% if page.role %}<p class="role">{{ page.role }}</p>{% endif %}
       <div class="bio">{{ content }}</div>
-      <hr class="divider">
-      <ul class="contact">
-        {% if page.cv %}<li class="cv"><a href="{{ base_path }}{{ page.cv }}" target="_blank" rel="noopener">CV (PDF)</a></li>{% endif %}
-      </ul>
     </aside>
 
     <div class="work">
