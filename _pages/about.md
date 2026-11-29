@@ -13,6 +13,13 @@ I research issues in the domain of consumer protections in generative AI context
 
 <hr class="divider">
 
+<ul class="contact-top">
+  <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+  <li><a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a></li>
+</ul>
+
+<hr class="divider">
+
 <p class="previous-heading"><strong>Previous work</strong></p>
 <ul class="previous">
   <li>Intern at <a href="https://cdt.org/">Center for Democracy and Technology</a></li>
