@@ -41,11 +41,11 @@
     a:hover { text-decoration: underline; }
 
     .page {
-      max-width: 1040px;
+      max-width: 1240px;
       margin: 0 auto;
       padding: 56px 32px 64px;
       display: grid;
-      grid-template-columns: 280px minmax(0, 1fr);
+      grid-template-columns: 380px minmax(0, 1fr);
       gap: 64px;
       align-items: start;
     }
@@ -53,22 +53,23 @@
     /* Left column: photo, bio, contact */
     .profile img {
       width: 100%;
+      max-width: 280px;
       aspect-ratio: 1;
       object-fit: cover;
       border-radius: 4px;
       display: block;
     }
-    .profile h1 { font-size: 20px; font-weight: 600; margin: 20px 0 2px; letter-spacing: -0.01em; }
-    .profile .role { color: var(--muted); font-size: 13.5px; margin: 0 0 16px; }
+    .profile h1 { font-size: 18px; font-weight: 600; margin: 20px 0 2px; letter-spacing: -0.01em; }
+    .profile .role { color: var(--muted); font-size: 11.5px; margin: 0 0 16px; }
     .profile { line-height: 1.4; }
-    .bio { font-size: 14px; }
+    .bio { font-size: 12px; }
     .bio p { margin: 0 0 12px; }
     .divider { border: 0; border-top: 1px solid var(--rule); margin: 18px 0 14px; }
     .previous-heading { margin: 0 0 6px !important; }
     .contact-top { list-style: none; padding: 0; margin: 0; }
     .contact-top li { margin: 0; }
     .divider.tight { margin: 8px 0; }
-    .cv-link { margin-left: 10px; font-size: 13.5px; }
+    .cv-link { margin-left: 10px; font-size: 11.5px; }
     .previous { list-style: none; padding: 0; margin: 0; }
     .previous li { margin: 0 0 5px; }
 
