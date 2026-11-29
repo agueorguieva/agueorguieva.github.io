@@ -1,7 +1,9 @@
 ---
 permalink: /
-title: "Hello!"
-author_profile: true
+title: "Anna-Maria Gueorguieva"
+layout: home
+role: "PhD Student, University of Washington Information School"
+cv: /files/gueorguieva_cv_2026.pdf
 redirect_from: 
   - /about/
   - /about.html
