@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-I research issues in the domain of consumer protections in generative AI contexts, including evaluations for AI systems based on legal requirements and data privacy.
+I study safety and data privacy in consumer-facing AI systems using empirical methods. I ground this work in law and policy, aiming to better understand and improve the legal mechanisms we use to constrain AI behavior and remedy harm.
 
 <hr class="divider">
 
