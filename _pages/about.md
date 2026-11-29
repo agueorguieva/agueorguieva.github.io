@@ -9,11 +9,15 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student at the University of Washington Information School advised by Prof. Nic Weber. I use empirical and computational methods to 1. evaluate AI in social and political contexts and 2. determine the effectiveness of legal regulation in mitigating harmful AI behavior or usage. My work on legal regulation provides insight and improvements for state level data privacy and artificial intelligence legislation. My recent academic affilitations include fellowships at the [Stanford RegLab](https://reglab.stanford.edu/) and the [Center for Democracy and Technology](https://cdt.org/).
+I research issues in the domain of consumer protections in generative AI contexts, including evaluations for AI systems based on legal requirements and data privacy.
 
-Before starting my PhD, I received my degrees in Data Science and Legal Studies at UC Berkeley, taught English in Bulgaria via a Fulbright fellowship, and was a research assistant at the [Institute for Computer Science, Artificial Intelligence, and Technology](https://insait.ai/). At Berkeley, I was the team lead for [Human Contexts and Ethics of Data](https://cdss.berkeley.edu/dsus/human-contexts-and-ethics#section-el--0), a [Coding it Forward](https://codingitforward.com/fellowship) fellow, and helped establish the human-rights centered [&lt;AI &amp; Equality&gt;](https://community.aiequalitytoolbox.com/feed) community.
+<hr class="divider">
 
-Before all of this, I was a proud attendee of public schools in California's Central Valley. Thanks to the advice and help of others, I've found opportunities and communities I'm passionate about - I'm always happy to chat about any relevant topics or lend a helping hand where possible, just send me an email. 
-
-
-
+<p class="previous-heading"><strong>Previous work</strong></p>
+<ul class="previous">
+  <li>Intern at <a href="https://cdt.org/">Center for Democracy and Technology</a></li>
+  <li>Fellow at <a href="https://reglab.stanford.edu/">Stanford RegLab</a></li>
+  <li>Researcher at <a href="https://insait.ai/">Institute for Computer Science, Artificial Intelligence, and Technology</a></li>
+  <li>Community coordinator at <a href="https://community.aiequalitytoolbox.com/feed">&lt;AI &amp; Equality&gt;</a></li>
+  <li>Team Lead at <a href="https://cdss.berkeley.edu/dsus/human-contexts-and-ethics#section-el--0">UC Berkeley Human Contexts and Ethics of Data</a></li>
+</ul>
