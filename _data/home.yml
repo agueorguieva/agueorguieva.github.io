@@ -76,7 +76,7 @@ research:
         url: "https://dl.acm.org/doi/10.1145/3805689.3812413"
 
   - title: "AI Usage by Political Candidates"
-    group: "Human-AI Impact"
+    group: "AI Usage and Sociotechnical Impacts"
     full_title: "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure"
     authors: "Gueorguieva, A-M., Tran, S., Weber, N."
     venue: "Under submission"
@@ -84,7 +84,7 @@ research:
     summary: ""
 
   - title: "Biased AI Hiring Recommendations Alter Human Decision Making" 
-    group: "Human-AI Impact"
+    group: "AI Usage and Sociotechnical Impacts"
     full_title: "No Thoughts Just AI: Biased Hiring Recommendations Alter Human Decision Making and Limit Human Autonomy"
     authors: "Wilson, K., Sim, M., Gueorguieva, A-M., Caliskan, A."
     venue: "Proceedings of the 2025 AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
