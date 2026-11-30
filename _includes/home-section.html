@@ -5,8 +5,13 @@
 {% if include.items and include.items.size > 0 %}
 <section class="list">
   <h2>{{ include.heading }}</h2>
+  {% assign current_group = "" %}
   <ul>
     {% for item in include.items %}
+    {% if item.group and item.group != current_group %}
+    {% assign current_group = item.group %}
+    <li class="group-heading">{{ item.group | escape }}</li>
+    {% endif %}
     <li>
       <details>
         <summary>
