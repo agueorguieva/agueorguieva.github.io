@@ -11,24 +11,37 @@
 #   links    list of {label, url}; shown as buttons when expanded
 
 research:
+  - title: "Privacy Without Remedy: An Assessment of Data Broker Compliance with California Privacy Law"
+    authors: "Gueorguieva, A-M., King, J., Panidapu, A., Ho, D."
+    venue: "Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency (FAccT)"
+    year: 2026
+    summary: ""
+    links:
+      - label: "Paper"
+        url: "https://dl.acm.org/doi/10.1145/3805689.3812413"
+
   - title: "Identifying Features Associated with Bias Against 93 Stigmatized Groups in Language Models and Mitigation with Guardrail Models"
     authors: "Gueorguieva, A-M., Caliskan, A."
-    venue: "Proceedings of the AAAI Conference on Artificial Intelligence, AI Alignment Track"
+    venue: "Proceedings of the 2026 AAAI Conference on Artificial Intelligence, AI Alignment Track (AAAI AIA)"
     year: 2026
     summary: ""
     links:
       - label: "Paper"
         url: "https://ojs.aaai.org/index.php/AAAI/article/view/41075"
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2512.19238"
 
   - title: "No Thoughts Just AI: Biased Hiring Recommendations Alter Human Decision Making and Limit Human Autonomy"
     authors: "Wilson, K., Sim, M., Gueorguieva, A-M., Caliskan, A."
-    venue: "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
+    venue: "Proceedings of the 2025 AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
     year: 2025
     summary: ""
     note: "Reported on by the Washington Post."
     links:
       - label: "Paper"
         url: "https://ojs.aaai.org/index.php/AIES/article/view/36749"
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2509.04404"
       - label: "Washington Post"
         url: "https://www.washingtonpost.com/business/2025/11/25/biased-ai-hiring-research-university-of-washington-study/"
 
@@ -41,28 +54,87 @@ research:
       - label: "arXiv"
         url: "https://arxiv.org/abs/2601.00996"
 
+  - title: "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure"
+    authors: "Gueorguieva, A-M., Tran, S., Weber, N."
+    venue: "Under submission"
+    summary: ""
+
+  - title: "US State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis"
+    authors: "Gueorguieva, A-M., Memon, SA., Kumar, A., Wang, LL., West, JD., Weber, N."
+    venue: "Under submission"
+    summary: ""
+
+  - title: "Location Persona-Assignment in Large Language Models Increases Implicit Bias and Reflects Geographic Political Biases"
+    authors: "Gueorguieva, A-M., Abdalla, A., Sekhar, C., Zhong, I., Vuong, T., Yang, I., Saxon, M., Caliskan, A."
+    venue: "Under submission"
+    summary: ""
+
+  - title: "Text-to-Video Generator Sora Amplifies Gender and Racial Stereotypes and Perpetuates Sexualization in Short-Form Videos"
+    authors: "Gueorguieva, A-M., Sun, Y., Tran, S., Caliskan, A."
+    venue: "Under submission"
+    summary: ""
+
   - title: "COMPL-AI Framework: A Technical Interpretation and LLM Benchmarking Suite for the EU Artificial Intelligence Act"
     authors: "Guldimann, P., Spiridonov, A., Staab, R., Jovanović, N., Vechev, V., Gueorguieva, A-M., Balunović, M., Konstantinov, N., Bielik, P., Tsankov, P., Vechev, M."
     venue: "arXiv preprint, October 2024"
     year: 2024
     summary: ""
-    note: "An interactive website lets you evaluate LLMs with this framework."
+    note: "Open-access website for evaluating LLMs with the framework. Reported on by Reuters and TechCrunch."
     links:
       - label: "arXiv"
         url: "https://arxiv.org/abs/2410.07959"
       - label: "Website"
         url: "https://compl-ai.org/"
+      - label: "Reuters"
+        url: "https://www.reuters.com/technology/artificial-intelligence/eu-ai-act-checker-reveals-big-techs-compliance-pitfalls-2024-10-16/"
+      - label: "TechCrunch"
+        url: "https://techcrunch.com/2024/10/16/latticeflows-llm-framework-takes-a-first-stab-at-benchmarking-big-ais-compliance-with-eu-ai-act/"
+
+  - title: "Enabling Input on Tiny/Headless Systems Using Morse Code"
+    authors: "Gueorguieva, A-M., Rakhmetulla, G., Sabbir Arif, A."
+    venue: "arXiv:2012.06708, December 2020"
+    year: 2020
+    summary: ""
+    links:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2012.06708"
 
 policy:
-  - title: "Human Rights, Transparency, and Stakeholder Involvement in AI Accountability: Public Comment Submitted to the U.S. National Telecommunications and Information Administration"
-    authors: "Gueorguieva, A-M., Cruz, S., Kallina, E., Kraft-Buchman, C."
-    venue: "<AI & Equality>, June 2023"
-    year: 2023
+  - title: "Proposals for Third-Party AI Assessment in 2026"
+    authors: "Gueorguieva, A-M., Bogen, M., O'Shaughnessy, M."
+    venue: "Center for Democracy and Technology, September 2026"
+    year: 2026
     summary: ""
-    note: "Cited by NTIA's AI Accountability Report."
+    links:
+      - label: "Read"
+        url: "https://cdt.org/insights/proposals-for-third-party-ai-assessment-in-2026/"
+
+  - title: "Getting Third-Party AI Assessment Right"
+    authors: "Bogen, M., O'Shaughnessy, M., Gueorguieva, A-M."
+    venue: "Center for Democracy and Technology, September 2026"
+    year: 2026
+    summary: ""
+    links:
+      - label: "Read"
+        url: "https://cdt.org/insights/getting-third-party-ai-assessment-right/"
+
+  - title: "2026 State and Federal AI Legislation Updates"
+    authors: "Hall, T., Dwyer, M., Gueorguieva, A-M."
+    venue: "Center for Democracy and Technology, August 2026"
+    year: 2026
+    summary: ""
+    links:
+      - label: "Read"
+        url: "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates/"
+
+  - title: "AI & Equality Input Comment to OHCHR's Call for Input for EMRTD Study \"Artificial Intelligence, Cultural Rights, and the Right to Development\""
+    authors: "Kallina, E., Safir, A.H., Soulimani, A., Makina, A., Gueorguieva, A-M., Neumann, A., Borda, A., Bar, A., Konda, C., Vergara, C., Lucchini, F., Moses, M.D., Çağlar, O., Bowies, W."
+    venue: "<AI & Equality>, submitted to the Office of the High Commissioner for Human Rights (OHCHR), January 2026"
+    year: 2026
+    summary: ""
     links:
       - label: "PDF"
-        url: "https://aiequalitytoolbox.com/wp-content/uploads/2023/06/NTIA-AI-Accountability-Comment-by-_AI-Equality_-Community.pdf"
+        url: "https://aiequalitytoolbox.com/wp-content/uploads/2025/12/AI-EQUALITY-Input-Comment-to-OHCHR_-AI-Cultural-Rights.pdf"
 
   - title: "The Effectiveness and Future of United States Executive Orders to Promote Human-Rights Based Artificial Intelligence"
     authors: "Gueorguieva, A-M."
@@ -72,6 +144,16 @@ policy:
     links:
       - label: "Read"
         url: "https://aiequalitytoolbox.com/community/publications/re-visions-of-now-and-future-2/"
+
+  - title: "Human Rights, Transparency, and Stakeholder Involvement in AI Accountability: Public Comment Submitted to the U.S. National Telecommunications and Information Administration"
+    authors: "Gueorguieva, A-M., Cruz, S., Kallina, E., Kraft-Buchman, C."
+    venue: "<AI & Equality>, June 2023"
+    year: 2023
+    summary: ""
+    note: "Cited by NTIA's AI Accountability Report."
+    links:
+      - label: "PDF"
+        url: "https://aiequalitytoolbox.com/wp-content/uploads/2023/06/NTIA-AI-Accountability-Comment-by-_AI-Equality_-Community.pdf"
 
 # The Datasets section appears on the page once it has at least one item.
 datasets:
