@@ -14,6 +14,7 @@
           {% if item.year %}<span class="item-year">{{ item.year }}</span>{% endif %}
         </summary>
         <div class="item-body">
+          {% if item.full_title %}<p class="item-full-title">{{ item.full_title | escape }}</p>{% endif %}
           {% if item.authors %}
           <p class="item-authors">{{ item.authors | escape | replace: "Gueorguieva, A-M.", "<strong>Gueorguieva, A-M.</strong>" }}</p>
           {% endif %}

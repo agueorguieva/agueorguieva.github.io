@@ -3,6 +3,7 @@
 # Each section is a list of items. Clicking an item's title on the page
 # expands it to show everything below the title. Fields:
 #   title    (required) shown in the list
+#   full_title  optional longer title, shown only when the item is expanded
 #   authors  author list; "Gueorguieva, A-M." is bolded automatically
 #   venue    where it appeared
 #   year     shown to the right of the title
@@ -11,7 +12,8 @@
 #   links    list of {label, url}; shown as buttons when expanded
 
 research:
-  - title: "Privacy Without Remedy: An Assessment of Data Broker Compliance with California Privacy Law"
+  - title: "Data Broker Compliance with California Privacy Law"
+    full_title: "Privacy Without Remedy: An Assessment of Data Broker Compliance with California Privacy Law"
     authors: "Gueorguieva, A-M., King, J., Panidapu, A., Ho, D."
     venue: "Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency (FAccT)"
     year: 2026
@@ -20,7 +22,8 @@ research:
       - label: "Paper"
         url: "https://dl.acm.org/doi/10.1145/3805689.3812413"
 
-  - title: "Identifying Features Associated with Bias Against 93 Stigmatized Groups in Language Models and Mitigation with Guardrail Models"
+  - title: "Bias Against Stigmatized Groups in Language Models and Mitigation with Guardrails"
+    full_title: "Identifying Features Associated with Bias Against 93 Stigmatized Groups in Language Models and Mitigation with Guardrail Models"
     authors: "Gueorguieva, A-M., Caliskan, A."
     venue: "Proceedings of the 2026 AAAI Conference on Artificial Intelligence, AI Alignment Track (AAAI AIA)"
     year: 2026
@@ -31,7 +34,8 @@ research:
       - label: "arXiv"
         url: "https://arxiv.org/abs/2512.19238"
 
-  - title: "No Thoughts Just AI: Biased Hiring Recommendations Alter Human Decision Making and Limit Human Autonomy"
+  - title: "Biased AI Hiring Recommendations Alter Human Decision Making" 
+    full_title: "No Thoughts Just AI: Biased Hiring Recommendations Alter Human Decision Making and Limit Human Autonomy"
     authors: "Wilson, K., Sim, M., Gueorguieva, A-M., Caliskan, A."
     venue: "Proceedings of the 2025 AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
     year: 2025
@@ -45,7 +49,8 @@ research:
       - label: "Washington Post"
         url: "https://www.washingtonpost.com/business/2025/11/25/biased-ai-hiring-research-university-of-washington-study/"
 
-  - title: "VEAT Quantifies Implicit Associations in Text-to-Video Generator Sora and Reveals Challenges in Bias Mitigation"
+  - title: "VEAT Measure for Implicit Associations in Text-to-Video Generation"
+    full_title: "VEAT Quantifies Implicit Associations in Text-to-Video Generator Sora and Reveals Challenges in Bias Mitigation"
     authors: "Sun, Y., Gueorguieva, A-M., Caliskan, A."
     venue: "Proceedings of the 2nd Annual Conference of the International Association for Safe & Ethical AI (IASEAI)"
     year: 2026
@@ -54,17 +59,20 @@ research:
       - label: "arXiv"
         url: "https://arxiv.org/abs/2601.00996"
 
-  - title: "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure"
+  - title: "AI Usage by Political Candidates"
+    full_title: "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure"
     authors: "Gueorguieva, A-M., Tran, S., Weber, N."
     venue: "Under submission"
     summary: ""
 
-  - title: "Text-to-Video Generator Sora Amplifies Gender and Racial Stereotypes and Perpetuates Sexualization in Short-Form Videos"
+  - title: "Stereotypes and Sexualization in Text-to-Video Generation"
+    full_title: "Text-to-Video Generator Sora Amplifies Gender and Racial Stereotypes and Perpetuates Sexualization in Short-Form Videos"
     authors: "Gueorguieva, A-M., Sun, Y., Tran, S., Caliskan, A."
     venue: "Under submission"
     summary: ""
 
-  - title: "COMPL-AI Framework: A Technical Interpretation and LLM Benchmarking Suite for the EU Artificial Intelligence Act"
+  - title: "COMPL-AI: Technical Benchmarking for EU AI Act"
+    full_title: "COMPL-AI Framework: A Technical Interpretation and LLM Benchmarking Suite for the EU Artificial Intelligence Act"
     authors: "Guldimann, P., Spiridonov, A., Staab, R., Jovanović, N., Vechev, V., Gueorguieva, A-M., Balunović, M., Konstantinov, N., Bielik, P., Tsankov, P., Vechev, M."
     venue: "arXiv preprint, October 2024"
     year: 2024
