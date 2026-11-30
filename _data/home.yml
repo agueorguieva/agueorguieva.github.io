@@ -34,21 +34,6 @@ research:
       - label: "arXiv"
         url: "https://arxiv.org/abs/2512.19238"
 
-  - title: "Biased AI Hiring Recommendations Alter Human Decision Making" 
-    full_title: "No Thoughts Just AI: Biased Hiring Recommendations Alter Human Decision Making and Limit Human Autonomy"
-    authors: "Wilson, K., Sim, M., Gueorguieva, A-M., Caliskan, A."
-    venue: "Proceedings of the 2025 AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
-    year: 2025
-    summary: ""
-    note: "Reported on by the Washington Post."
-    links:
-      - label: "Paper"
-        url: "https://ojs.aaai.org/index.php/AIES/article/view/36749"
-      - label: "arXiv"
-        url: "https://arxiv.org/abs/2509.04404"
-      - label: "Washington Post"
-        url: "https://www.washingtonpost.com/business/2025/11/25/biased-ai-hiring-research-university-of-washington-study/"
-
   - title: "VEAT Measure for Implicit Associations in Text-to-Video Generation"
     full_title: "VEAT Quantifies Implicit Associations in Text-to-Video Generator Sora and Reveals Challenges in Bias Mitigation"
     authors: "Sun, Y., Gueorguieva, A-M., Caliskan, A."
@@ -72,6 +57,22 @@ research:
     venue: "Under submission"
     year: 2026
     summary: ""
+
+  - title: "Biased AI Hiring Recommendations Alter Human Decision Making" 
+    full_title: "No Thoughts Just AI: Biased Hiring Recommendations Alter Human Decision Making and Limit Human Autonomy"
+    authors: "Wilson, K., Sim, M., Gueorguieva, A-M., Caliskan, A."
+    venue: "Proceedings of the 2025 AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
+    year: 2025
+    summary: ""
+    note: "Reported on by the Washington Post."
+    links:
+      - label: "Paper"
+        url: "https://ojs.aaai.org/index.php/AIES/article/view/36749"
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2509.04404"
+      - label: "Washington Post"
+        url: "https://www.washingtonpost.com/business/2025/11/25/biased-ai-hiring-research-university-of-washington-study/"
+
 
   - title: "COMPL-AI: Technical Benchmarking for EU AI Act"
     full_title: "COMPL-AI Framework: A Technical Interpretation and LLM Benchmarking Suite for the EU Artificial Intelligence Act"
@@ -118,7 +119,8 @@ policy:
       - label: "Read"
         url: "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates/"
 
-  - title: "AI & Equality Input Comment to OHCHR's Call for Input for EMRTD Study \"Artificial Intelligence, Cultural Rights, and the Right to Development\""
+  - title: "AI & Equality Input Comment to OHCHR's Call for Input"
+    full_title: "AI & Equality Input Comment to OHCHR's Call for Input for EMRTD Study \"Artificial Intelligence, Cultural Rights, and the Right to Development\""
     authors: "Kallina, E., Safir, A.H., Soulimani, A., Makina, A., Gueorguieva, A-M., Neumann, A., Borda, A., Bar, A., Konda, C., Vergara, C., Lucchini, F., Moses, M.D., Çağlar, O., Bowies, W."
     venue: "<AI & Equality>, submitted to the Office of the High Commissioner for Human Rights (OHCHR), January 2026"
     year: 2026
@@ -127,7 +129,8 @@ policy:
       - label: "PDF"
         url: "https://aiequalitytoolbox.com/wp-content/uploads/2025/12/AI-EQUALITY-Input-Comment-to-OHCHR_-AI-Cultural-Rights.pdf"
 
-  - title: "The Effectiveness and Future of United States Executive Orders to Promote Human-Rights Based Artificial Intelligence"
+  - title: "U.S. Executive Orders for Human-Rights Based AI"
+    full_title: "The Effectiveness and Future of United States Executive Orders to Promote Human-Rights Based Artificial Intelligence"
     authors: "Gueorguieva, A-M."
     venue: "Re-visions of Now & Future: Commentary & Research on Contemporary AI and a Way Forward, Vol. 2, Ch. 2, <AI & Equality>, October 2024"
     year: 2024
@@ -136,7 +139,8 @@ policy:
       - label: "PDF"
         url: "https://aiequalitytoolbox.com/wp-content/uploads/2024/10/2-The-Effectiveness-and-Future-of-United-States-Executive-Orders-to-Promote-Human-Rights-Based-Artificial-Intelligence.pdf"
 
-  - title: "Human Rights, Transparency, and Stakeholder Involvement in AI Accountability: Public Comment Submitted to the U.S. National Telecommunications and Information Administration"
+  - title: "AI Accountability: Public Comment to the U.S. NTIA"
+    full_title: "Human Rights, Transparency, and Stakeholder Involvement in AI Accountability: Public Comment Submitted to the U.S. National Telecommunications and Information Administration"
     authors: "Gueorguieva, A-M., Cruz, S., Kallina, E., Kraft-Buchman, C."
     venue: "<AI & Equality>, June 2023"
     year: 2023
