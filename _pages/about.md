@@ -20,7 +20,7 @@ I study safety and data privacy in consumer-facing AI systems using empirical me
 
 <hr class="divider tight">
 
-<p class="previous-heading"><strong>Previous work</strong> <a class="cv-link" href="{{ page.cv }}" target="_blank" rel="noopener">CV (PDF)</a></p>
+<p class="previous-heading"><strong>Affiliations and Previous Work</strong> <a class="cv-link" href="{{ page.cv }}" target="_blank" rel="noopener">CV (PDF)</a></p>
 <ul class="previous">
   <li>Intern at <a href="https://cdt.org/">Center for Democracy and Technology</a></li>
   <li>Fellow at <a href="https://reglab.stanford.edu/">Stanford RegLab</a></li>
