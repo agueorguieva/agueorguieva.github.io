@@ -127,6 +127,17 @@ policy:
       - label: "Read"
         url: "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates/"
 
+  - title: "Regulating Data Brokers in the Age of AI: A California Case Study"
+    authors: "Gueorguieva, A-M., King, J., Panidapu, A., Ho, D."
+    venue: "Policy Brief, Stanford Institute for Human-Centered AI (HAI), in collaboration with Stanford RegLab, August 2026"
+    year: 2026
+    summary: ""
+    links:
+      - label: "Read"
+        url: "https://hai.stanford.edu/policy/regulating-data-brokers-in-the-age-of-ai-a-california-case-study"
+      - label: "PDF"
+        url: "https://hai.stanford.edu/assets/files/hai-policy-brief-regulating-data-brokers-in-the-age-of-ai.pdf"
+
   - title: "<AI & Equality> Input Comment to OHCHR's Call for Input"
     full_title: "AI & Equality Input Comment to OHCHR's Call for Input for EMRTD Study \"Artificial Intelligence, Cultural Rights, and the Right to Development\""
     authors: "Kallina, E., Safir, A.H., Soulimani, A., Makina, A., Gueorguieva, A-M., Neumann, A., Borda, A., Bar, A., Konda, C., Vergara, C., Lucchini, F., Moses, M.D., Çağlar, O., Bowies, W."
