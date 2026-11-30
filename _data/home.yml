@@ -54,21 +54,6 @@ research:
       - label: "arXiv"
         url: "https://arxiv.org/abs/2601.00996"
 
-  - title: "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure"
-    authors: "Gueorguieva, A-M., Tran, S., Weber, N."
-    venue: "Under submission"
-    summary: ""
-
-  - title: "US State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis"
-    authors: "Gueorguieva, A-M., Memon, SA., Kumar, A., Wang, LL., West, JD., Weber, N."
-    venue: "Under submission"
-    summary: ""
-
-  - title: "Location Persona-Assignment in Large Language Models Increases Implicit Bias and Reflects Geographic Political Biases"
-    authors: "Gueorguieva, A-M., Abdalla, A., Sekhar, C., Zhong, I., Vuong, T., Yang, I., Saxon, M., Caliskan, A."
-    venue: "Under submission"
-    summary: ""
-
   - title: "Text-to-Video Generator Sora Amplifies Gender and Racial Stereotypes and Perpetuates Sexualization in Short-Form Videos"
     authors: "Gueorguieva, A-M., Sun, Y., Tran, S., Caliskan, A."
     venue: "Under submission"
@@ -89,15 +74,6 @@ research:
         url: "https://www.reuters.com/technology/artificial-intelligence/eu-ai-act-checker-reveals-big-techs-compliance-pitfalls-2024-10-16/"
       - label: "TechCrunch"
         url: "https://techcrunch.com/2024/10/16/latticeflows-llm-framework-takes-a-first-stab-at-benchmarking-big-ais-compliance-with-eu-ai-act/"
-
-  - title: "Enabling Input on Tiny/Headless Systems Using Morse Code"
-    authors: "Gueorguieva, A-M., Rakhmetulla, G., Sabbir Arif, A."
-    venue: "arXiv:2012.06708, December 2020"
-    year: 2020
-    summary: ""
-    links:
-      - label: "arXiv"
-        url: "https://arxiv.org/abs/2012.06708"
 
 policy:
   - title: "Proposals for Third-Party AI Assessment in 2026"
@@ -142,8 +118,8 @@ policy:
     year: 2024
     summary: ""
     links:
-      - label: "Read"
-        url: "https://aiequalitytoolbox.com/community/publications/re-visions-of-now-and-future-2/"
+      - label: "PDF"
+        url: "https://aiequalitytoolbox.com/wp-content/uploads/2024/10/2-The-Effectiveness-and-Future-of-United-States-Executive-Orders-to-Promote-Human-Rights-Based-Artificial-Intelligence.pdf"
 
   - title: "Human Rights, Transparency, and Stakeholder Involvement in AI Accountability: Public Comment Submitted to the U.S. National Telecommunications and Information Administration"
     authors: "Gueorguieva, A-M., Cruz, S., Kallina, E., Kraft-Buchman, C."
