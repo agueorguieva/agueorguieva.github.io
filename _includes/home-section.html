@@ -11,12 +11,11 @@
       <details>
         <summary>
           <span class="item-title">{{ item.title | escape }}</span>
-          {% if item.year %}<span class="item-year">{{ item.year }}</span>{% endif %}
         </summary>
         <div class="item-body">
           {% if item.full_title %}<p class="item-full-title">{{ item.full_title | escape }}</p>{% endif %}
           {% if item.authors %}
-          <p class="item-authors">{{ item.authors | escape | replace: "Gueorguieva, A-M.", "<strong>Gueorguieva, A-M.</strong>" }}</p>
+          <p class="item-authors">{{ item.authors | escape | replace: "Gueorguieva, A-M.", "<strong>Gueorguieva, A-M.</strong>" }}{% if item.year %} ({{ item.year }}){% endif %}</p>
           {% endif %}
           {% if item.venue %}<p class="item-venue">{{ item.venue | escape }}</p>{% endif %}
           {% if item.summary and item.summary != "" %}<div class="item-summary">{{ item.summary | markdownify }}</div>{% endif %}
