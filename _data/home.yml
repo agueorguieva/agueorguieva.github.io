@@ -63,12 +63,14 @@ research:
     full_title: "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure"
     authors: "Gueorguieva, A-M., Tran, S., Weber, N."
     venue: "Under submission"
+    year: 2026
     summary: ""
 
   - title: "Stereotypes and Sexualization in Text-to-Video Generation"
     full_title: "Text-to-Video Generator Sora Amplifies Gender and Racial Stereotypes and Perpetuates Sexualization in Short-Form Videos"
     authors: "Gueorguieva, A-M., Sun, Y., Tran, S., Caliskan, A."
     venue: "Under submission"
+    year: 2026
     summary: ""
 
   - title: "COMPL-AI: Technical Benchmarking for EU AI Act"
