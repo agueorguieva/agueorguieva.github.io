@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-I study safety, bias, and data privacy in consumer-facing AI systems using empirical methods. I ground this work in law and policy, aiming to better understand and improve the legal mechanisms we use to constrain AI behavior and remedy harm.
+I study consumer protection issues (safety, bias, and data privacy) in consumer-facing AI systems using empirical methods. I ground this work in law and policy, aiming to better understand and improve the legal mechanisms we use to promote accountability, constrain AI behavior, and remedy harm.
 
 <hr class="divider tight">
 
